@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "My Portfolio",
+    "slug": "my-portfolio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F0F0F"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F0F0F"
+      },
+      "package": "com.umair.portfolio"
+    },
+    "ios": {
+      "bundleIdentifier": "com.umair.portfolio",
+      "supportsTablet": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "5f4773b2-1d60-46dc-ae54-5d4eaef19981"
+      }
+    }
+  }
+}
