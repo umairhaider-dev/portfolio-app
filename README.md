@@ -60,6 +60,12 @@ eas build --platform android --profile production
 - GitHub: [@umairhaider](https://github.com/umairhaider)
 - LinkedIn: [linkedin.com/in/umairhaider](https://linkedin.com/in/umairhaider)
 
+## 📸 Screenshots
+
+| Home | Projects | Skills | Contact |
+|------|----------|--------|---------|
+| ![Home](screenshots/home.png) | ![Projects](screenshots/projects.png) | ![Skills](screenshots/skills.png) | ![Contact](screenshots/contact.png) |
+
 ## 📄 License
 
 MIT License — feel free to use this as a template for your own portfolio!
